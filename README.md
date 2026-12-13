@@ -2,7 +2,8 @@
 
 ## Team Details
 * **Student 1:** Amir Kosover | [Enter ID]
-* **Student 2:** [Partner Full Name or N/A] | [Enter ID or N/A]
+* **Student 2:** Shahar Rachiman | [Enter ID or N/A]
+* **Student 3:** Eden Hen Ben Margi | [Enter ID or N/A]
 * **GitHub Repository:** [https://github.com/AmirKosover/smart-campus-parking-ex7](https://github.com/AmirKosover/smart-campus-parking-ex7)
 * **Course:** 61756 - Software Engineering Methods, Braude College of Engineering, Karmiel
 
